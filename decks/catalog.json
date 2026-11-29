@@ -3,10 +3,10 @@
   "decks": [
     {
       "id": "first-words-en-es",
-      "version": 5,
+      "version": 6,
       "formatVersion": 1,
       "name": "Primeras palabras",
-      "description": "109 palabras para chicos: escuchá la consigna o la palabra en inglés y tocá la imagen correcta.",
+      "description": "109 palabras para chicos: escuchá la palabra en inglés y tocá la imagen correcta.",
       "tags": [
         "Palabras",
         "Para chicos"
@@ -14,9 +14,9 @@
       "language": "en",
       "nativeLanguage": "es",
       "wordCount": 109,
-      "file": "first-words-en-es-v5.zip",
-      "bytes": 2047522,
-      "sha256": "e7252747d339c4a03f888e2b2eea0a40c88984a470e7202e3a7029aa92e7a4c0"
+      "file": "first-words-en-es-v6.zip",
+      "bytes": 2047495,
+      "sha256": "0ce7582e4005011c27d72eb7e5d726ab7f4e4acb71cc8ee71c07d7168aab3428"
     }
   ]
 }
