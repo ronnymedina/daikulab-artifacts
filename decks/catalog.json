@@ -3,7 +3,7 @@
   "decks": [
     {
       "id": "phrasal-verbs-1-en-es",
-      "version": 1,
+      "version": 2,
       "formatVersion": 2,
       "name": "Phrasal verbs cotidianos · Parte 1",
       "description": "22 phrasal verbs de los que más se usan al hablar, cada uno con frases de situaciones reales.",
@@ -14,9 +14,9 @@
       "language": "en",
       "nativeLanguage": "es",
       "wordCount": 22,
-      "file": "phrasal-verbs-1-en-es-v1.zip",
-      "bytes": 1155401,
-      "sha256": "53f549e921782d5f80b5f89a9a6fafc61f841cd2441ecc76b2cd903ddba52afa"
+      "file": "phrasal-verbs-1-en-es-v2.zip",
+      "bytes": 1155798,
+      "sha256": "ab97542cfb2c8ff4d0bfabc808433969525a60995b17ae7dd904412e70c6361e"
     },
     {
       "id": "first-words-en-es",
